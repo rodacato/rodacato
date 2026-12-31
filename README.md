@@ -1,37 +1,42 @@
 ## Hey there! I'm Adrian Castillo 👋
 
-**Backend & Platform Engineer** | **Domain-Driven Design** | **AI Infrastructure**
-*17+ years shipping production systems — APIs, fintech, healthcare, IoT/telematics, event-driven architectures*
+**Senior Backend Engineer & Tech Lead** · Ruby on Rails, TypeScript
 
-Based in Colima, México. I design systems around clear domain boundaries, explicit contracts, and boring infrastructure. I'd rather ship a reliable API than a clever one.
+I'm from Colima, México, and I've been building software since 2007. The work I do best is redesigning a backend while it keeps running and teaching the team the new design. The last time, it was a bill-payments API: clients kept the same interface while payments moved to the new design one biller at a time.
 
-🛠️ **Currently** — Senior Software Engineer (consultant) at **Encontrack**: Rust real-time device communications for a 200k+ vehicle fleet-tracking platform, plus a Rails inventory system and a React Native + Node product.
+🛠️ **Currently** at **Encontrack**, a vehicle-tracking platform with nearly 500,000 vehicles across México. I led the team that built its equipment inventory and device commands system, in Rails.
 
-📝 I write about architecture, technical decisions, and AI experiments at **[notdefined.dev](https://notdefined.dev)** · [CV](https://notdefined.dev/cv)
-
----
-
-### What I'm Building
-
-| Project | What it is | Stack | Links |
-|---------|-----------|-------|-------|
-| **Dojo** | Daily practice against vibe coding — pick a kata, no AI, honest feedback from an LLM sensei | TypeScript · React · Hono · PostgreSQL | [repo](https://github.com/rodacato/dojo) · [live](https://dojo.notdefined.dev) |
-| **Drawhaus** | Self-hosted Excalidraw alternative with real-time collaboration | TypeScript · React · Express · PostgreSQL | [repo](https://github.com/rodacato/drawhaus) · [live](https://drawhaus.notdefined.dev) |
-| **Stockerly** | Open-source fintech — DDD with 6 bounded contexts, multi-provider market data gateway | Ruby · Rails · Hotwire · PostgreSQL | [repo](https://github.com/rodacato/stockerly) · [live](https://stockerly.notdefined.dev) |
-| **Mi Feria** | Cycle-aware personal finance, mobile-first — your month doesn't start on the 1st | TypeScript · React Native · Expo · Firebase | [live](https://mi-feria.notdefined.dev) |
-
-→ Writeups and more at **[notdefined.dev/projects](https://notdefined.dev/projects)**
+📄 [CV](https://notdefined.dev/cv) · 📝 I write in Spanish at [notdefined.dev](https://notdefined.dev) · 💬 [LinkedIn](https://www.linkedin.com/in/rodacato/)
 
 ---
 
-### How I Work
+### What I use every day
 
-- **Domain-Driven Design** (functional and tactical) with hexagonal architecture and explicit contracts
-- **Event-driven systems** — bounded contexts, railway-oriented flows, circuit breakers, rate limiting
-- **Rust in production** — real-time device communications at IoT scale (200k+ vehicles)
-- **AI infrastructure, not just usage** — Dojo's LLM sensei and Stockerly's multi-provider gateway; also built [SheLLM](https://github.com/rodacato/SheLLM) (unified LLM REST API) and [KenoBot](https://github.com/rodacato/kenobot) (cognitive-memory assistant)
-- **Quality discipline** — CI gates, self-hosted SonarQube, e2e tests, security scanning
-- **Self-hosted infra** — Kamal on Hetzner, Cloudflare Tunnel, Tailscale
+**[Drawhaus](https://github.com/rodacato/drawhaus)** · TypeScript, React, Express, PostgreSQL · [live](https://drawhaus.notdefined.dev)
+
+I draw a lot of diagrams, mostly to explain what I want to build. I love Excalidraw, so I built my own whiteboard on top of it: on my server, organized my way, open from anywhere. These days my agents draw the diagrams for me, and I answer on the board.
+
+**[Unpivotal](https://github.com/rodacato/unpivotal)** · Ruby on Rails
+
+I grew up on Pivotal Tracker and never forgot it. It was simple, and it fit any team I put it in. Now that agents get so much done in a day, I wanted that back: one ordered backlog for all my projects and ideas. Agents pick up stories and leave notes over MCP; accepting the work is my call. It's very new.
+
+### What I'm learning with
+
+**[Dojo](https://github.com/rodacato/dojo)** is where AI helps me practice, but I do the work: I solve the kata on my own, and then an LLM sensei tells me the truth about it. It's not where I want it yet, and I'm still working on it. · [live](https://dojo.notdefined.dev)
+
+### Just for fun
+
+- **[Knotty](https://github.com/rodacato/knotty)**: I like woodworking, but it takes patience and time, and I'm short on time. Knotty helps me design plywood furniture, see it in 3D and get the cut list, so my time goes into building it. The app is in Spanish. · [live](https://rodacato.github.io/knotty/)
+- **[SheLLM](https://github.com/rodacato/SheLLM)**: a REST API over the Claude Code and Codex CLIs. It's how I started playing with LLMs from my own code; now it's my sandbox.
+- **[Stockerly](https://github.com/rodacato/stockerly)**: helps me think before I buy or sell an investment. Several revamps in, still looking for the middle ground.
+- **[Mi Feria](https://mi-feria.notdefined.dev)**: my first mobile app, in React Native. I enjoyed building it and got tired of app store bureaucracy, so I reach for PWAs first now.
+
+### Retired, no regrets
+
+- **[KenoBot](https://github.com/rodacato/kenobot)** (2026): I went down a rabbit hole on how human memory works and tried to build an assistant around it. It ended up as a glorified search, better assistants came along, and I let it go. Most addictive thing I've built.
+- **[Inboxed](https://github.com/rodacato/inboxed)** (2026): a self-hosted server for catching test emails. The MVP worked, but going further meant spending my whole learning budget on email infrastructure. I stopped there, with a lot of respect for the companies that make email look easy.
+
+Want to try Drawhaus or Dojo without installing them? Message me on [LinkedIn](https://www.linkedin.com/in/rodacato/) and I'll send you an invite.
 
 ---
 
@@ -44,8 +49,6 @@ Based in Colima, México. I design systems around clear domain boundaries, expli
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
 ---
 

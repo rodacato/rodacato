@@ -17,12 +17,12 @@ Change the canonical place in [`rodacato/notdefined`](https://github.com/rodacat
 
 | What changed | Canonical place | Mirror here |
 |---|---|---|
-| A flagship project | `src/content/projects/<slug>.md` | Its row in *What I'm Building* |
+| A flagship project | `src/content/projects/<slug>.md` | Its entry in *What I use every day*, *What I'm learning with* or *Just for fun* |
 | A job, a date, the title or the years | `src/data/cv.ts` + `src/data/site.ts` | The header and the *Currently* line |
-| Stack, tooling or infra | The stack section in `src/pages/about.astro` | *Tech Stack* / *How I Work*, if it is a headline change |
+| Stack, tooling or infra | The stack section in `src/pages/about.astro` | *Tech Stack*, if it is a headline change |
 
 - Link to `notdefined.dev/projects` instead of copying full descriptions, and to `notdefined.dev/cv` instead of keeping a CV here.
-- Keep *What I'm Building* to about four active projects.
+- *What I use every day* leads and stays at two or three projects; the rest get one entry each.
 - When a fact changes, search both repos for the old value.
 
 ## Writing the README
