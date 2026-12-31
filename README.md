@@ -18,7 +18,7 @@ Based in Colima, México. I design systems around clear domain boundaries, expli
 | **Dojo** | Daily practice against vibe coding — pick a kata, no AI, honest feedback from an LLM sensei | TypeScript · React · Hono · PostgreSQL | [repo](https://github.com/rodacato/dojo) · [live](https://dojo.notdefined.dev) |
 | **Drawhaus** | Self-hosted Excalidraw alternative with real-time collaboration | TypeScript · React · Express · PostgreSQL | [repo](https://github.com/rodacato/drawhaus) · [live](https://drawhaus.notdefined.dev) |
 | **Stockerly** | Open-source fintech — DDD with 6 bounded contexts, multi-provider market data gateway | Ruby · Rails · Hotwire · PostgreSQL | [repo](https://github.com/rodacato/stockerly) · [live](https://stockerly.notdefined.dev) |
-| **Mi Feria** | Cycle-aware personal finance, mobile-first — your month doesn't start on the 1st | TypeScript · React Native · Expo · Firebase | [repo](https://github.com/rodacato/mi-feria) · [live](https://mi-feria.notdefined.dev) |
+| **Mi Feria** | Cycle-aware personal finance, mobile-first — your month doesn't start on the 1st | TypeScript · React Native · Expo · Firebase | [live](https://mi-feria.notdefined.dev) |
 
 → Writeups and more at **[notdefined.dev/projects](https://notdefined.dev/projects)**
 
