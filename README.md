@@ -18,7 +18,7 @@ I draw a lot of diagrams, mostly to explain what I want to build. I love Excalid
 
 **[Unpivotal](https://github.com/rodacato/unpivotal)** · Ruby on Rails
 
-I grew up on Pivotal Tracker and never forgot it. It was simple, and it fit any team I put it in. Now that agents get so much done in a day, I wanted that back: one ordered backlog for all my projects and ideas. Agents pick up stories and leave notes over MCP; accepting the work is my call. It's very new.
+I grew up on Pivotal Tracker and never forgot it. It was simple, and it fit any team I put it in. Now that agents get so much done in a day, I wanted that back: one ordered backlog for all my projects and ideas. Agents pick up stories and leave notes over MCP; accepting the work is my call.
 
 ### What I'm learning with
 
@@ -37,6 +37,8 @@ I grew up on Pivotal Tracker and never forgot it. It was simple, and it fit any 
 - **[Inboxed](https://github.com/rodacato/inboxed)** (2026): a self-hosted server for catching test emails. The MVP worked, but going further meant spending my whole learning budget on email infrastructure. I stopped there, with a lot of respect for the companies that make email look easy.
 
 Want to try Drawhaus or Dojo without installing them? Message me on [LinkedIn](https://www.linkedin.com/in/rodacato/) and I'll send you an invite.
+
+→ More about each project at **[notdefined.dev/projects](https://notdefined.dev/projects)** (in Spanish)
 
 ---
 
