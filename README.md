@@ -4,7 +4,7 @@
 
 I'm from Colima, México, and I've been building software since 2007. The work I do best is redesigning a backend while it keeps running and teaching the team the new design. The last time, it was a bill-payments API: clients kept the same interface while payments moved to the new design one biller at a time.
 
-🛠️ **Currently** at **Encontrack**, a vehicle-tracking platform with nearly 500,000 vehicles across México. I led the team that built its equipment inventory and device commands system, in Rails.
+🛠️ **Currently** at **Encontrack**, a nationwide vehicle-tracking platform in México. I designed its equipment inventory and device commands system, in Rails, and led the team that built it.
 
 📄 [CV](https://notdefined.dev/cv) · 📝 I write in Spanish at [notdefined.dev](https://notdefined.dev) · 💬 [LinkedIn](https://www.linkedin.com/in/rodacato/)
 
