@@ -28,8 +28,7 @@ I grew up on Pivotal Tracker and never forgot it. It was simple, and it fit any 
 
 - **[Knotty](https://github.com/rodacato/knotty)**: I like woodworking, but it takes patience and time, and I'm short on time. Knotty helps me design plywood furniture, see it in 3D and get the cut list, so my time goes into building it. The app is in Spanish. · [live](https://rodacato.github.io/knotty/)
 - **[SheLLM](https://github.com/rodacato/SheLLM)**: a REST API over the Claude Code and Codex CLIs. It's how I started playing with LLMs from my own code; now it's my sandbox.
-- **[Stockerly](https://github.com/rodacato/stockerly)**: helps me think before I buy or sell an investment. Several revamps in, still looking for the middle ground.
-- **[Mi Feria](https://mi-feria.notdefined.dev)**: my first mobile app, in React Native. I enjoyed building it and got tired of app store bureaucracy, so I reach for PWAs first now.
+- **[Stockerly](https://github.com/rodacato/stockerly)**: helps me think before I buy or sell an investment. I built it while learning my way around stocks and crypto.
 
 ### Retired, no regrets
 
