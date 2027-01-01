@@ -1,6 +1,6 @@
 ## Hey there! I'm Adrian Castillo 👋
 
-**Senior Backend Engineer & Tech Lead** · Ruby on Rails, TypeScript
+**Senior Backend Engineer & Tech Lead** · Ruby on Rails, Node.js, TypeScript
 
 I'm from Colima, México, and I've been building software since 2007. The work I do best is redesigning a backend while it keeps running and teaching the team the new design. The last time, it was a bill-payments API: clients kept the same interface while payments moved to the new design one biller at a time.
 
